@@ -1,8 +1,7 @@
 import glob,bisect
 f,=glob.glob('/input/*')
 w=open('/output%sout'%f[6:-2],'w')
-a=map(int,open(f).read().split()).__next__
-for _ in' '*a():
+for l in[*open(f)][2::2]:
  d=[]
- for _ in' '*a():j=bisect.bisect_left(d,x:=a());d[j:j+1]=x,
+ for x in map(int,l.split()):d[(i:=bisect.bisect(d,x-1)):i+1]=x,
  print(len(d),file=w)
